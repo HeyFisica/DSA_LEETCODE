@@ -53,6 +53,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/HeyFisica/DSA_LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HeyFisica/DSA_LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HeyFisica/DSA_LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/HeyFisica/DSA_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/HeyFisica/DSA_LEETCODE/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sorting
 |  |
@@ -194,6 +195,7 @@
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/HeyFisica/DSA_LEETCODE/tree/master/0287-find-the-duplicate-number) |
 | [0658-find-k-closest-elements](https://github.com/HeyFisica/DSA_LEETCODE/tree/master/0658-find-k-closest-elements) |
+| [3884-first-matching-character-from-both-ends](https://github.com/HeyFisica/DSA_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
